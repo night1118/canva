@@ -1,0 +1,6 @@
+{
+  "name": "Canva 可画 - 互动魔镜",
+  "description": "基于MediaPipe手势识别与Gemini AI的实时魔法着色H5互动，一键将黑白自拍蜕变为精美2D动漫世界",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
